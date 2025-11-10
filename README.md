@@ -1,0 +1,2 @@
+# HomePageTemplate
+ホームページのテンプレート
